@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HABANOS — Portfolio</title>
+<meta name="claude:search" content="Portfolio chiến dịch Countdown 2027 tại The Lounge của Habanos Specialist Vietnam. Người xem phát video motion với đồng hồ chạy theo phim, kéo để xoay 360 độ khối cảnh cắt giấy 18 lớp, phóng to key visual và xem từng phần được tách riêng: đồng hồ, khung 40 khách, giờ và địa điểm, booking. Nền đen chuyển dần sang đỏ rượu, chữ vàng ánh kim theo logo. Case study, campaign portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital,wght@1,400;1,500&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+/* Cinzel Bold bổ sung dấu tiếng Việt, giấy phép OFL trong font/OFL.txt */
+@font-face{font-family:'Habanos Countdown VN';src:url(font/countdown-vn.woff2) format('woff2');font-weight:700;font-display:swap}
+/* Ý: trang đi từ 21:00 đến 00:00. Nền đen của logo ấm dần thành đỏ rượu của key visual, sáng nhất ở cuối.
+   Mọi tiêu đề: Cinzel, như chữ HABANOS SPECIALIST trong phim. Chữ: Alegreya Sans, gần nét chữ nhân văn trong logo Habanos; Alegreya nghiêng cho lời phụ như dải ruy băng trên key visual. */
+:root{color-scheme:dark;--den:#000;--than:#12070a;--ruou:#360a13;--do:#691e23;--vang:#d9bb7a;--sang:#f2e4b4;--chu:#efe3cd;--la:#8f4b30;
+ --foil:linear-gradient(100deg,#a9793a 0%,#e6cb86 22%,#f6ecb4 40%,#c89d57 62%,#edd796 82%,#b1833f 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:#000}
+body{margin:0;background:var(--den);color:var(--chu);font:400 19px/1.55 "Alegreya Sans","Gill Sans",sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
+img,video{display:block;max-width:100%}img{height:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--sang);outline-offset:4px}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2,h3,.so,b.foil{font-family:'Habanos Countdown VN',Cinzel,Georgia,serif;font-weight:700}
+h1,h2,h3{line-height:1.3;text-wrap:balance}
+h2{font-size:clamp(27px,3.5vw,46px);color:var(--sang)}
+h3{font-size:21px;color:var(--sang)}
+.foil{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.it{font-family:Alegreya,Georgia,serif;font-style:italic}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(5vw,18px)}
+section{padding-block:clamp(72px,9vw,136px);position:relative}
+.lead{margin-top:18px;max-width:58ch}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}
+.zoom img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.zoom:hover img{transform:scale(1.03)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.mo{position:relative;min-height:min(100vh,900px);padding:0;overflow:hidden;display:grid;align-items:center;background:radial-gradient(60% 80% at 78% 60%,#3b0c14 0,#12060a 55%,#000 82%)}
+.mo .w{width:100%;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:40px;position:relative}
+.mo .logo{width:min(250px,60vw);mix-blend-mode:lighten}
+.mo h1{font-size:clamp(33px,5.3vw,74px);line-height:1.08;margin-top:clamp(36px,7vh,76px);padding-bottom:.06em;text-wrap:nowrap}
+.mo .sub{font-size:clamp(21px,2.1vw,27px);color:var(--vang);margin-top:14px}
+.mo .lead{color:var(--chu)}
+.mo .nut{position:absolute;left:50%;bottom:0;translate:-50% 50%;display:inline-flex;align-items:center;gap:14px;min-height:64px;padding:0 30px 0 9px;border-radius:99px;background:#14060a;border:2px solid var(--vang);color:var(--sang);font-size:21px;font-weight:500;white-space:nowrap;text-decoration:none;box-shadow:0 14px 34px rgba(0,0,0,.6);transition:background .25s}
+.mo .nut i{width:46px;height:46px;border-radius:50%;background:var(--foil);display:grid;place-items:center;transition:scale .25s}
+.mo .nut i::after{content:"";border-left:14px solid #2a0a0e;border-block:9px solid transparent;margin-left:4px}
+.mo .nut:hover{background:#3a0c14}.mo .nut:hover i{scale:1.08}
+.vom{position:relative;justify-self:center;width:min(100%,430px);z-index:1}
+.vom .khung{border-radius:999px 999px 0 0;padding:7px;background:var(--foil);box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.vom video{width:100%;aspect-ratio:640/1086;object-fit:cover;border-radius:999px 999px 0 0;background:#2a0910;max-height:none}
+.mo>svg{position:absolute;right:-20vw;top:50%;width:min(80vw,1100px);translate:0 -50%;opacity:.2}
+@media(max-width:760px){.mo .w{grid-template-columns:1fr;padding-block:28px 64px}.vom{width:min(78vw,340px)}.mo>svg{width:150vw;top:72%;right:-25vw}.mo h1{margin-top:32px}}
+</style>
+<header class="mo" id="dau">
+ <svg class="dh" data-t="23.75" aria-hidden="true"></svg>
+ <div class="w">
+  <div>
+   <img class="logo" src="img/logo.webp" alt="Logo Habanos Specialist" width="888" height="354">
+   <h1 class="foil">Countdown 2027<br>The Lounge</h1>
+   <p class="sub it">40 seats, one skyline, midnight</p>
+   <p class="lead">Chiến dịch đêm giao thừa cho Habanos Specialist Vietnam: một key visual và một video motion, kể một đêm Sài Gòn từ lúc lên đèn đến 00:00.</p>
+  </div>
+  <div class="vom"><div class="khung"><video data-loop src="v/mo-dau.mp4" poster="img/mo-dau.webp" muted loop playsinline preload="metadata" aria-label="Thành phố cắt giấy dựng lên quanh toà nhà Habanos Specialist"></video></div><a class="nut" href="#phim"><i></i>Xem video</a></div>
+ </div>
+</header>
+
+<style>
+.de{background:var(--than)}
+.de .top{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px);align-items:end}
+.de .so{font-size:clamp(170px,27vw,380px);line-height:.74;letter-spacing:-.02em;padding:.08em .06em .08em 0}
+.de .muc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:clamp(44px,6vw,84px)}
+.de .muc>div{border-top:1px solid rgba(217,187,122,.45);padding-top:18px}
+.de .muc p{margin-top:10px}
+@media(max-width:760px){.de .top,.de .muc{grid-template-columns:1fr}}
+</style>
+<section class="de">
+ <div class="w">
+  <div class="top">
+   <div class="so foil" aria-hidden="true">40</div>
+   <div><h2>Bốn mươi chỗ, chỉ nhận đặt trước</h2>
+   <p class="lead">Chỉ 40 chỗ, một đêm giao thừa sang trọng, ít người.</p></div>
+  </div>
+  <div class="muc">
+   <div><h3>Mục tiêu</h3><p>Bán hết chỗ đặt trước cho đêm Countdown. Đồng thời giới thiệu Lounge như một địa điểm riêng tư cho buổi gặp gỡ và tiệc nhỏ sau mùa lễ.</p></div>
+   <div><h3>Khách mời</h3><p>Khách thân thiết, hội viên, doanh nhân và người nước ngoài 30–50 tuổi. Họ tìm một nơi để ngồi lại, không phải một nơi để chen chân.</p></div>
+   <div><h3>Điểm nhấn của đêm</h3><p>DJ set, canapés và khoảnh khắc đếm ngược nhìn ra thành phố. Từ 21:00 ngày 31/12/2026 đến 01:00 ngày 01/01/2027.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.giay{background:var(--than);overflow:hidden}
+.giay .dau{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,80px);align-items:start}
+.giay .dau .lead:first-child{margin-top:8px}
+.giay .canh{perspective:2600px;height:clamp(560px,64vw,800px);margin-top:20px;display:grid;place-items:center;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;--s:1px}
+.giay .canh.keo{cursor:grabbing}
+.giay .chong{position:relative;height:68%;aspect-ratio:9/16;transform-style:preserve-3d;transform:rotateX(calc(var(--x,5)*1deg)) rotateY(calc(var(--y,-38)*1deg));pointer-events:none}
+.giay .chong img{position:absolute;inset:0;width:100%;height:100%;transform:translateX(calc(var(--d,0)*var(--k,1)*1%)) translateZ(calc((var(--n) - 9)*var(--z,67)*var(--s)))}
+.giay .chong img[data-l=troi]{backface-visibility:hidden}
+.giay .goi{text-align:center;color:var(--vang);font-size:18px}
+.giay .muc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:clamp(44px,6vw,84px)}
+.giay .muc>div{border-top:1px solid rgba(217,187,122,.45);padding-top:18px}
+.giay .muc p{margin-top:10px}
+@media(max-width:760px){.giay .dau,.giay .muc{grid-template-columns:1fr}.giay .canh{height:420px;--s:.26px}}
+</style>
+<section class="giay" id="chat-lieu">
+ <div class="w">
+  <div class="dau">
+   <h2>Cả đêm giao thừa được cắt từ giấy</h2>
+   <div><p class="lead">Mùa lễ hội, đâu đâu cũng là footage quay sẵn và hình ảnh người thật, lướt qua là quên. Countdown 2027 đi hướng khác: dùng hiệu ứng paper cut để dựng lại thành phố, toà nhà và bữa tiệc bằng những lớp giấy.</p>
+   <p class="lead">Hình ảnh lạ mắt giữ người xem dừng lại. Phần giấy chưa kể hết khiến họ muốn đến Lounge để thấy tận mắt.</p></div>
+  </div>
+  <div class="canh" id="canhgiay" tabindex="0" role="group" aria-label="Khối giấy xoay 360 độ, kéo hoặc dùng phím mũi tên để xoay"><div class="chong" id="chong" role="img" aria-label="Cảnh trong video tách thành 18 lớp giấy, từ bầu trời, cao ốc, đồng hồ đến toà nhà Habanos Specialist, dòng người, xe cộ và khung viền"><img style="--n:0" data-l="troi" src="img/lop-troi.webp" alt=""><img style="--n:1.5;--d:6" data-l="caooc" src="img/lop-caooc.webp" alt=""><img style="--n:2.2;--d:72" data-l="thap" src="img/lop-thap.webp" alt=""><img style="--n:3.2" data-l="dongho" src="img/lop-dongho.webp" alt=""><img style="--n:4.2" data-l="may" src="img/lop-may.webp" alt=""><img style="--n:5.2;--d:24" data-l="nhado" src="img/lop-nhado.webp" alt=""><img style="--n:6.6;--d:40" data-l="nhasau" src="img/lop-nhasau.webp" alt=""><img style="--n:7.6;--d:44" data-l="nhatruoc" src="img/lop-nhatruoc.webp" alt=""><img style="--n:10.6" data-l="mattien" src="img/lop-mattien.webp" alt=""><img style="--n:11.4" data-l="lau" src="img/lop-lau.webp" alt=""><img style="--n:12.1" data-l="gian" src="img/lop-gian.webp" alt=""><img style="--n:12.8" data-l="co" src="img/lop-co.webp" alt=""><img style="--n:13.6;--d:10" data-l="chu" src="img/lop-chu.webp" alt=""><img style="--n:14" data-l="duong" src="img/lop-duong.webp" alt=""><img style="--n:14.7" data-l="cay" src="img/lop-cay.webp" alt=""><img style="--n:15.3" data-l="nguoi" src="img/lop-nguoi.webp" alt=""><img style="--n:15.9" data-l="xe" src="img/lop-xe.webp" alt=""><img style="--n:17.4" data-l="khung" src="img/lop-khung.webp" alt=""></div></div>
+  <p class="goi it">Nhấn giữ và kéo để xoay 360°</p>
+  <div class="muc">
+   <div><h3>Chất liệu giấy</h3><p>Mặt giấy có vân thô, mép viền vàng, lớp trước đổ bóng xuống lớp sau. Ánh đèn hắt ra từ từng ô cửa làm cảnh giấy ấm lên như có người bên trong.</p></div>
+   <div><h3>Sáng tạo trong chuyển động</h3><p>Thành phố bung mở như một cuốn sách dựng hình. Nhà gấp lên từ mặt phố, mây treo bằng sợi dây, bánh răng đồng hồ quay dần về nửa đêm.</p></div>
+   <div><h3>Gợi tò mò về không gian thật</h3><p>Ban công, quầy bar, ô cửa sáng đèn đều hiện ra, nhưng chỉ bằng giấy. Người xem phải tự hình dung căn phòng thật, và cách duy nhất để biết là đặt chỗ.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.phim{background:linear-gradient(var(--than),#26080f)}
+.phim .san{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.phim .may{position:relative;border:6px solid #000;outline:1px solid var(--vang);background:#000}
+.phim .may video{width:100%;aspect-ratio:9/16;background:#1c060b}
+.phim .bam{position:absolute;inset:0;border:0;background:none;display:grid;place-items:center;width:100%}
+.phim .bam i{width:92px;height:92px;border-radius:50%;background:var(--foil);display:grid;place-items:center;box-shadow:0 14px 40px rgba(0,0,0,.55);transition:transform .25s}
+.phim .bam:hover i{transform:scale(1.07)}
+.phim .bam i::after{content:"";border-left:26px solid #2a0a0e;border-block:16px solid transparent;margin-left:7px}
+.phim .may.chay .bam{display:none}
+.phim #tai{position:absolute;left:0;right:0;bottom:14%;text-align:center;color:var(--sang);pointer-events:none;text-shadow:0 1px 8px #000}
+.phim .gio{display:grid;grid-template-columns:minmax(150px,250px) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;margin-top:clamp(28px,4vw,52px)}
+.phim .gio b{display:block;font-size:clamp(44px,6.4vw,88px);line-height:.95;font-variant-numeric:tabular-nums lining-nums;padding-bottom:.05em}
+.phim .gio p{min-height:3.1em}
+@media(max-width:860px){.phim .san{grid-template-columns:1fr}.phim .gio{grid-template-columns:clamp(120px,34vw,220px) minmax(0,1fr)}.phim .may{max-width:400px;margin:0 auto;width:100%;order:2}}
+</style>
+<section class="phim" id="phim">
+ <div class="w">
+  <div class="san">
+   <div class="may" id="may"><video id="film" poster="img/film-poster.webp" playsinline preload="metadata"></video><button class="bam" id="bam" type="button" aria-label="Phát video motion có tiếng"><i></i></button><span id="tai" role="status"></span></div>
+   <div>
+    <h2>Chiếc đồng hồ dẫn cả bộ phim</h2>
+    <p class="lead">Đồng hồ treo trên trời lúc 21:00, theo máy quay đi vào Lounge, rồi trở lại giữa thành phố khi hai kim chập nhau. Mỗi lần nó xuất hiện là đêm gần nửa đêm hơn, nên cảm giác hồi hộp đến từ thời gian chứ không từ tiếng ồn.</p>
+    <div class="gio"><svg class="dh" id="dhphim" data-t="21" aria-hidden="true"></svg><div><b class="foil" id="sogio">21:00</b><p class="it" id="loi">Phát phim để kim chạy theo từng cảnh.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.kv{background:linear-gradient(#26080f,var(--ruou) 40%)}
+.kv .san{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(28px,5vw,80px);align-items:start}
+.kv .poster{position:sticky;top:24px;box-shadow:0 50px 100px rgba(0,0,0,.55);aspect-ratio:1704/2368}
+.kv .ben{display:grid;gap:clamp(30px,4vw,52px)}
+ .kv figcaption{margin-top:20px}
+.kv figcaption h3{margin-bottom:4px}
+.kv .tach img{width:100%;filter:drop-shadow(0 16px 22px rgba(0,0,0,.5))}
+.kv .dh1{max-width:540px;width:100%;justify-self:center}
+.kv .ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.24fr) minmax(0,.74fr);gap:clamp(24px,3.4vw,52px);margin-top:clamp(56px,7vw,100px)}
+.kv .ba figure{display:grid;grid-template-rows:subgrid;grid-row:span 2;row-gap:0}
+.kv .ba img{align-self:center}
+@media(max-width:860px){.kv .san{grid-template-columns:1fr}.kv .poster{position:static}.kv .ba{grid-template-columns:1fr;gap:44px}.kv .ba figure{display:block}.kv .ba figure:last-child img{max-width:330px}}
+</style>
+<section class="kv" id="key-visual">
+ <div class="w san">
+  <button class="zoom poster" type="button" data-z="img/kv.webp"><img src="img/kv.webp" alt="Key visual Countdown 2027 The Lounge: đồng hồ vàng phía trên, khách ngồi trong lounge, bảng thông tin đặt chỗ phía dưới" loading="lazy"></button>
+  <div class="ben">
+   <div><h2>Key visual đọc từ trên xuống như một đêm</h2><p class="lead">Bầu trời và đồng hồ, rồi căn phòng, rồi thông tin đặt chỗ. Các phần chính được tách riêng để thấy rõ từng lớp giấy.</p></div>
+   <figure class="tach dh1"><img src="img/tach-dongho.webp" width="850" height="860" alt="Đồng hồ mang tên Countdown 2027 The Lounge, tách nền" loading="lazy"><figcaption><h3>Tên chương trình nằm trong đồng hồ</h3><p>Kim dừng trước nửa đêm. Người xem tự đếm nốt phần còn lại.</p></figcaption></figure>
+  </div>
+ </div>
+ <div class="w ba">
+  <figure class="tach"><img src="img/tach-40khach.webp" width="1000" height="225" alt="Khung chữ Giới hạn 40 khách, chỉ nhận đặt trước" loading="lazy"><figcaption><h3>Giới hạn 40 khách</h3><p>Khung chữ lớn nhất phần dưới, dành cho điều quyết định việc đặt chỗ.</p></figcaption></figure>
+  <figure class="tach"><img src="img/tach-giodiadiem.webp" width="1195" height="262" alt="Ruy băng ghi 21:00 ngày 31/12/2026 đến 01:00 ngày 01/01/2027, Lounge Lầu 3, 23–25 Hai Bà Trưng, Q.1, TP.HCM" loading="lazy"><figcaption><h3>Thời gian và địa điểm</h3><p>Hai dòng trên cùng một ruy băng, đọc xong là biết đến lúc nào, ở đâu.</p></figcaption></figure>
+  <figure class="tach"><img src="img/tach-booking.webp" width="610" height="114" alt="Nút Booking: 0909 123 456" loading="lazy"><figcaption><h3>Booking</h3><p>Bước cuối cùng, gọn như một nút bấm.</p></figcaption></figure>
+ </div>
+</section>
+
+<style>
+.giu{background:var(--ruou)}
+.giu .doi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,28px);margin-top:clamp(36px,5vw,64px)}
+.giu video{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 42%;background:#2a0910}
+.giu figcaption{margin-top:12px}
+.giu dl{margin-top:clamp(44px,6vw,80px);font-size:clamp(20px,2vw,25px)}
+.giu dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,28px);padding:15px 0;border-top:1px solid rgba(217,187,122,.3)}
+.giu dt{color:var(--sang)}.giu dd{opacity:.72}
+.giu .dau{font-size:18px;border:0!important;padding-bottom:8px!important}
+.giu .dau dt,.giu .dau dd{color:var(--vang);opacity:1}
+.mau{display:grid;grid-template-columns:2fr 1.5fr 1fr 1fr;margin-top:clamp(44px,6vw,80px)}
+.mau div{min-height:170px;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;line-height:1.3}
+.mau span{font-variant-numeric:tabular-nums;opacity:.85;font-size:16px}
+@media(max-width:600px){.mau{grid-template-columns:1fr 1fr}.mau div{min-height:120px}}
+</style>
+<section class="giu">
+ <div class="w">
+  <h2>Năng lượng tăng dần, nhưng luôn được giữ lại</h2>
+  <p class="lead">Có DJ, có pháo hoa, có đếm ngược, mà vẫn là một buổi tối lịch thiệp. Phần khó nhất của hướng hình ảnh là biết dừng ở đâu.</p>
+  <div class="doi">
+   <figure><video data-loop src="v/dj.mp4" poster="img/dj.webp" muted loop playsinline preload="metadata" aria-label="DJ đứng sau bàn gỗ khắc lá"></video><figcaption>DJ mặc tuxedo, đứng trước quầy rượu, sau bàn gỗ khắc hình lá.</figcaption></figure>
+   <figure><video data-loop src="v/canapes.mp4" poster="img/canapes.webp" muted loop playsinline preload="metadata" aria-label="Quầy canapés"></video><figcaption>Quầy canapés bày như một quầy trang sức.</figcaption></figure>
+  </div>
+  <dl>
+   <div class="dau"><dt>Giữ</dt><dd>Tránh</dd></div>
+   <div><dt>Ánh nến, đèn chùm, đèn trong ô cửa sổ</dt><dd>Neon, laser, khói sân khấu</dd></div>
+   <div><dt>Khách ngồi trò chuyện, nâng ly</dt><dd>Đám đông nhảy trước bục DJ</dd></div>
+   <div><dt>Đỏ rượu và vàng ánh kim</dt><dd>Nhiều màu chọi nhau</dd></div>
+   <div><dt>Phim chỉ bung pháo hoa một lần, ở 00:00</dt><dd>Cao trào ngay từ giây đầu</dd></div>
+  </dl>
+  <div class="mau">
+   <div style="background:#000">Đen của logo<span>#000000</span></div>
+   <div style="background:var(--foil);color:#2a0a0e">Vàng ánh kim<span>#D9BB7A là tông giữa</span></div>
+   <div style="background:#8f4b30">Nâu lá thuốc<span>#8F4B30</span></div>
+   <div style="background:#691e23">Đỏ rượu<span>#691E23</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.sau{background:linear-gradient(var(--ruou),var(--do) 55%)}
+.sau .bo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px) clamp(14px,2vw,28px);margin-top:clamp(36px,5vw,64px)}
+.sau figure:first-child{grid-column:1/-1}.sau .zoom{aspect-ratio:8/5}.sau figure:first-child .zoom{aspect-ratio:2/1}
+.sau figcaption{margin-top:12px}
+.sau figcaption h3{margin-bottom:2px}
+</style>
+<section class="sau">
+ <div class="w">
+  <h2>Hết giao thừa, căn phòng vẫn còn đó</h2>
+  <p class="lead">Mục tiêu thứ hai được cài sẵn trong key visual. Cùng một không gian, ba cách ngồi, để khách hình dung được buổi gặp của chính mình ở Lounge sau mùa lễ.</p>
+  <div class="bo">
+   <figure><button class="zoom" type="button" data-z="img/nhom-bon.webp"><img src="img/nhom-bon.webp" alt="Bốn người ngồi quanh bàn trong lounge" loading="lazy"></button><figcaption><h3>Bàn bốn người</h3><p>Bữa gặp đối tác hoặc bạn lâu năm, có canapés và champagne.</p></figcaption></figure>
+   <figure><button class="zoom" type="button" data-z="img/nhom-hai.webp"><img src="img/nhom-hai.webp" alt="Hai người ngồi ở góc sofa" loading="lazy"></button><figcaption><h3>Góc hai người</h3><p>Yên, sát cửa sổ nhìn ra thành phố.</p></figcaption></figure>
+   <figure><button class="zoom" type="button" data-z="img/nhom-dung.webp"><img src="img/nhom-dung.webp" alt="Nhóm khách đứng nâng ly" loading="lazy"></button><figcaption><h3>Tiệc đứng nhỏ</h3><p>Một nhóm nâng ly, cả phòng là của mình.</p></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<style>
+.ket{background:var(--do);overflow:hidden;padding-bottom:0}
+.ket .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(28px,6vw,96px);align-items:end}
+.ket .chu{padding-bottom:clamp(60px,8vw,120px)}
+.ket b{display:block;font-size:clamp(84px,13vw,176px);line-height:.85;font-variant-numeric:lining-nums;letter-spacing:-.01em;padding:.04em 0 .14em}
+.ket .khung{border-radius:999px 999px 0 0;padding:7px 7px 0;background:var(--foil)}
+.ket video{width:100%;aspect-ratio:640/1000;object-fit:cover;object-position:50% 0;border-radius:999px 999px 0 0;background:#2a0910}
+.ket dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 24px;margin-top:34px}
+.ket dt{color:var(--vang)}
+.chan{background:#000;padding:44px 0}
+.chan .w{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.chan img{width:210px}
+.chan p{color:var(--vang);font-size:17px}
+@media(max-width:760px){.ket .w{grid-template-columns:1fr}.ket .chu{padding-bottom:0}.ket .khung{width:min(78vw,340px);margin:0 auto}}
+</style>
+<section class="ket">
+ <div class="w">
+  <div class="chu"><b class="foil">00:00</b><h2>Pháo hoa chỉ nở một lần</h2>
+   <dl><dt>Khách hàng</dt><dd>Habanos Specialist Vietnam</dd><dt>Chiến dịch</dt><dd>Countdown 2027 The Lounge</dd><dt>Hạng mục</dt><dd>Key visual, video motion</dd><dt>Thực hiện</dt><dd>Hậu Nguyễn (KUNU)</dd></dl></div>
+  <div class="khung"><video data-loop src="v/nua-dem.mp4" poster="img/nua-dem.webp" muted loop playsinline preload="metadata" aria-label="Đồng hồ điểm nửa đêm, pháo hoa trên thành phố"></video></div>
+ </div>
+</section>
+<footer class="chan"><div class="w"><img src="img/logo.webp" alt="Habanos Specialist" width="888" height="354" loading="lazy"><p>Dành cho khách từ 18 tuổi trở lên</p></div></footer>
+
+<style>
+#lb{border:0;padding:0;background:none;width:100vw;height:100vh;max-width:none;max-height:none;overflow:auto;cursor:zoom-out}
+#lb::backdrop{background:rgba(6,2,3,.93)}
+#lb img{margin:0 auto;max-height:96vh;width:auto;padding:2vh 0}
+#lb.to img{max-height:none;max-width:none}
+#lb button{position:fixed;top:16px;right:16px;min-height:46px;padding:0 20px;border:1px solid var(--vang);background:#000;color:var(--sang)}
+</style>
+<dialog id="lb" aria-label="Ảnh phóng to"><img alt=""><button type="button">Đóng</button></dialog>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* Đồng hồ vẽ bằng SVG */
+const pt=(a,r)=>[Math.sin(a)*r,-Math.cos(a)*r].map(n=>n.toFixed(1)),TAU=Math.PI*2;
+const gear=(x,y,r,n,d)=>{let p='';for(let i=0;i<n;i++)[[0,.86],[.22,1],[.5,1],[.72,.86]].forEach(([o,k])=>{p+=(p?'L':'M')+pt((i+o)/n*TAU,r*k)});
+ let s='';for(let i=0;i<5;i++){const[a,b]=pt(i/5*TAU,r*.76);s+=`M0 0L${a} ${b}`}
+ return `<g transform="translate(${x} ${y})"><g class="bx" style="--d:${d}s"><path d="${p}Z" fill="none" stroke="url(#v)" stroke-width="4"/><circle r="${r*.7}" fill="none" stroke="url(#v)" stroke-width="5"/><path d="${s}" stroke="url(#v)" stroke-width="7"/><circle r="${r*.17}" fill="url(#v)"/></g></g>`};
+const RO=['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'];
+$$('svg.dh').forEach(s=>{s.setAttribute('viewBox','-260 -260 520 520');
+ let t='';for(let i=0;i<60;i++){const[a,b]=pt(i/60*TAU,238),[c,d]=pt(i/60*TAU,250);t+=`M${a} ${b}L${c} ${d}`}
+ s.innerHTML=`<defs><linearGradient id="v" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b1833f"/><stop offset=".4" stop-color="#f6ecb4"/><stop offset=".7" stop-color="#c89d57"/><stop offset="1" stop-color="#edd796"/></linearGradient></defs>
+ <circle r="252" fill="none" stroke="#d9bb7a" stroke-width="5"/><circle r="236" fill="none" stroke="#d9bb7a" stroke-width="3"/><path d="${t}" stroke="#d9bb7a" stroke-width="4"/><circle r="172" fill="none" stroke="#d9bb7a" stroke-width="5"/>`
+ +RO.map((r,i)=>`<text transform="rotate(${i*30}) translate(0 -190)" text-anchor="middle" font-family="Alegreya Sans,serif" font-weight="700" font-size="42" fill="#e6cb86">${r}</text>`).join('')
+ +gear(-72,-62,62,18,40)+gear(66,-48,70,20,-46)+gear(-44,76,72,20,-46)+gear(78,72,54,16,36)
+ +`<path class="kg" d="M-7 14L-9 -70L0 -112L9 -70L7 14Z" fill="#fbf3cd" stroke="#3a0c12" stroke-width="3"/><path class="kp" d="M-5 20L-7 -110L0 -166L7 -110L5 20Z" fill="#fbf3cd" stroke="#3a0c12" stroke-width="3"/><circle r="13" fill="#d9bb7a" stroke="#3a0c12" stroke-width="3"/>`;
+ dat(s,+s.dataset.t)});
+function dat(s,h){$('.kg',s).setAttribute('transform',`rotate(${h%12*30})`);$('.kp',s).setAttribute('transform',`rotate(${h%1*360})`)}
+
+/* Cảnh phim: g = giây trong phim, h = giờ trên đồng hồ trong phim */
+const CANH=[
+ [1.4,'Phố xá dựng lên từng lớp giấy, đồng hồ chỉ 21:00.'],
+ [4.2,'Khách xuống phố, thảm đỏ trải trước cửa.'],
+ [7.2,'Máy quay đi lên, lướt qua những người đến sớm.'],
+ [10.8,'Lời mời đầu tiên, đặt ngay trên đầu căn phòng.'],
+ [14,'Nhạc bắt đầu, vẫn ở cạnh quầy rượu.'],
+ [17,'Một nhịp chậm lại trước cao trào.'],
+ [20.2,'Mọi người quay ra cửa sổ, nhìn về cùng một phía.'],
+ [22.6,'Hai kim chập nhau, ly nâng lên, pháo hoa nở.'],
+ [28.5,'Cảnh phim khép lại thành key visual cùng thông tin đặt chỗ.']];
+const MOC=[[0,21],[5.5,21],[9,23.67],[12.5,23.75],[15,23.88],[19,23.95],[21,24],[99,24]];
+const gio=t=>{for(let i=1;i<MOC.length;i++)if(t<=MOC[i][0]){const[a,x]=MOC[i-1],[b,y]=MOC[i];return x+(y-x)*(t-a)/(b-a)}return 24};
+const film=$('#film'),may=$('#may'),dh=$('#dhphim'),so=$('#sogio'),loi=$('#loi');
+let cu=-2;
+const ve=()=>{const t=film.currentTime,h=gio(t),m=Math.floor(h*60+.01)%1440;dat(dh,h);
+ so.textContent=String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+ let k=0;CANH.forEach((c,i)=>{if(t>=c[0]-1.2)k=i});
+ if(k!==cu){cu=k;loi.textContent=CANH[k][1]}};
+const vong=()=>{ve();if(!film.paused)requestAnimationFrame(vong)};
+/* Tải cả phim vào bộ nhớ để tua được ở mọi nơi lưu trữ; nếu không tải được thì phát thẳng từ tệp */
+const tai=$('#tai');let hua=null,doi=false,san=false;
+const nap=()=>hua||(hua=(async()=>{const r=await fetch('v/film.mp4');if(!r.ok)throw 0;const rd=r.body.getReader(),k=[];let n=0;
+  for(;;){const{done,value}=await rd.read();if(done)break;k.push(value);n+=value.length;if(doi)tai.textContent='Đang tải phim, '+(n/1048576).toFixed(1)+' MB'}
+  film.src=URL.createObjectURL(new Blob(k,{type:'video/mp4'}))})().catch(()=>{film.src='v/film.mp4'}).then(()=>new Promise(r=>{if(film.readyState)r();else film.addEventListener('loadedmetadata',r,{once:true})})).then(()=>{san=true;tai.textContent=''}));
+const phat=async()=>{doi=true;if(!san){tai.textContent='Đang tải phim';await nap()}may.classList.add('chay');film.controls=true;
+  try{await film.play()}catch(e){if(e.name==='NotAllowedError'){film.muted=true;film.play().catch(()=>{})}}};
+$('#bam').onclick=()=>phat();
+$('.mo .nut').onclick=e=>{e.preventDefault();may.scrollIntoView({block:'center'});phat()};
+film.addEventListener('play',()=>vong());film.addEventListener('seeked',()=>{if(san)ve()});
+const gan=new IntersectionObserver(es=>{if(es[0].isIntersecting){gan.disconnect();nap()}},{rootMargin:'300px'});gan.observe(may);
+
+/* Clip nền chỉ chạy khi đang thấy */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const nhin=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.2});$$('video[data-loop]').forEach(v=>nhin.observe(v))}
+
+/* Khối giấy: kéo để xoay 360 độ, thả tay thì trôi thêm một chút */
+{const ch=$('#chong'),cg=$('#canhgiay');let x=5,y=-38,vy=0,giu=null,dung=false,thay=false,raf=0,t0=0;
+const dat3=()=>{ch.style.setProperty('--x',x);ch.style.setProperty('--y',y);const r=y*Math.PI/180;ch.style.setProperty('--k',Math.max(-.3,Math.min(1,-Math.sin(r)/.6)));ch.style.setProperty('--z',44+24*Math.sin(2*r)**2)};
+const it=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const chay=t=>{raf=0;if(!thay)return;if(!giu){if(Math.abs(vy)>.03){y+=vy;vy*=.94;dat3()}else if(!dung&&!it){t0=t0||t;y=-38+Math.sin((t-t0)/2600)*9;dat3()}else return}raf=requestAnimationFrame(chay)};
+const goi=()=>{if(!raf)raf=requestAnimationFrame(chay)};
+cg.addEventListener('pointerdown',e=>{if(e.button)return;giu={x:e.clientX,y:e.clientY};dung=true;vy=0;cg.setPointerCapture(e.pointerId);cg.classList.add('keo')});
+cg.addEventListener('pointermove',e=>{if(!giu)return;const dx=(e.clientX-giu.x)*.42;y+=dx;vy=it?0:dx;x=Math.max(-22,Math.min(28,x-(e.clientY-giu.y)*.12));giu={x:e.clientX,y:e.clientY};dat3()});
+const tha=()=>{giu=null;cg.classList.remove('keo');goi()};cg.addEventListener('pointerup',tha);cg.addEventListener('pointercancel',tha);cg.addEventListener('dragstart',e=>e.preventDefault());
+cg.addEventListener('keydown',e=>{const d={ArrowLeft:-12,ArrowRight:12}[e.key];if(!d)return;e.preventDefault();dung=true;vy=0;y+=d;dat3()});
+new IntersectionObserver(es=>{thay=es[0].isIntersecting;if(thay)goi()}).observe(cg);dat3()}
+
+/* Phóng to ảnh: bấm ảnh để xem cỡ thật, bấm ngoài để đóng */
+const lb=$('#lb'),li=$('img',lb);
+$$('[data-z]').forEach(b=>b.onclick=()=>{li.src=b.dataset.z;li.alt=$('img',b).alt;lb.classList.remove('to');lb.showModal()});
+lb.onclick=e=>{if(e.target===li)lb.classList.toggle('to');else lb.close()};
+}
+</script>
+<style>.bx{animation:xoay calc(max(var(--d),-1*var(--d))) linear infinite}@keyframes xoay{to{transform:rotate(360deg)}}</style>
+</body>
+</html>
